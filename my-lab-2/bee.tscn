@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://8nqm6mg0gyum"]
+
+[node name="Node2D" type="Node2D" unique_id=1520598629]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=819485762]
+offset_left = 176.0
+offset_top = 186.0
+offset_right = 445.0
+offset_bottom = 340.0
+color = Color(1, 0.8352941, 0.29411766, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=992624583]
+offset_left = 225.0
+offset_top = 186.0
+offset_right = 248.0
+offset_bottom = 340.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1923966523]
+offset_left = 296.0
+offset_top = 186.0
+offset_right = 319.0
+offset_bottom = 340.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="." unique_id=1737222992]
+offset_left = 369.0
+offset_top = 187.0
+offset_right = 392.0
+offset_bottom = 341.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="." unique_id=1884046417]
+offset_left = 264.0
+offset_top = 126.0
+offset_right = 303.0
+offset_bottom = 186.0
+color = Color(0.6228127, 0.7769485, 0.9108956, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="." unique_id=868318600]
+offset_left = 311.0
+offset_top = 142.0
+offset_right = 350.0
+offset_bottom = 202.0
+color = Color(0.6228127, 0.7769485, 0.9108956, 1)
